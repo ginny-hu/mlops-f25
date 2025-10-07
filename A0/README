@@ -1,4 +1,32 @@
-Summarize what you did
-Make a note on what was easy, what was hard, if you got stuck anywhere
-Note if anyone helped you
-If you use other resources, be sure to list them
+# Summarize what you did
+1. Initial Setup & Data Preparation
+Loaded the Boston Housing data, splitting predictors (features) and target (housing prices).
+Visualized the distribution of predictors and their relationship with the target.
+2. Define Cost Function
+Selected Mean Squared Error as the cost function. The training process aims to minimize it.
+3. Gradient Descent
+Calculated the gradient of the cost function with respect to weights and bias.
+Iteratively adjusted them to minimize the cost.
+4. Prediction & Result Evaluation
+Applied the linear equation using the final trained parameters (w, b) to generate predictions.
+Computed the cost or visualized predicted vs. actual values to evaluate performance.
+5. Feature Scaling
+Used StandardScaler to normalize features. Retrained gradient descent on scaled features to reduce cost.
+6. Regularization (Ridge & Lasso)
+To prevent overfitting and improve generalization, tested different regularization types.
+Ridge Regression with L2(squared values):
+  A higher lambda increases the penalty, leading to underfitting.
+  Implemented compute_cost_ridge and compute_gradient_ridge to include the L2 term.
+Lasso Regression with L1(absolute values):
+  Since the L1 norm is not differentiable at zero, used Coordinate Descent.
+  Implemented soft_threshold, compute_rho_j, and coordinate_descent_lasso.
+7. Interpreting the Results
+Interpreted what the trained weights imply about each predictor’s influence.
+
+# Make a note on what was easy, what was hard, if you got stuck anywhere
+It's easy to define, visualize, standardize data, and compute the cost function by using python library.
+Some part of parameters are missing in the tutorial, and hard to understand how do Gradient Descent and Regressions work.
+
+# Resources
+https://towardsdatascience.com/predict-housing-price-using-linear-regression-in-python-bfc0fcfff640/
+https://www.geeksforgeeks.org/machine-learning/linear-regression-python-implementation/

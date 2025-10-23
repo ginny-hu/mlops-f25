@@ -7,10 +7,10 @@
 - deploy_notes.md: Internal notes for building and deploying the project
 
 #URL hosted on AWS:
-https://your-load-balancer-url.amazonaws.com/predict
+https://10.0.140.45:80.amazonaws.com/predict
 
 Send a POST request with JSON input to receive a prediction.
 ##Example Request
-POST https://your-load-balancer-url.amazonaws.com/predict
+POST https://10.0.140.45:80.amazonaws.com/predict
 "Content-Type: application/json"
 '{"CRIM":0.1,"ZN":12,"INDUS":7.5,"CHAS":0,"NOX":0.5,"RM":6.2,"AGE":45,"DIS":4.9,"RAD":3,"TAX":300,"PTRATIO":18,"B":390,"LSTAT":5.2}'

@@ -9,9 +9,9 @@ import os
 
 app = FastAPI()
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-model_path = os.path.join(BASE_DIR, "..", "trained_model.pkl")
-model = joblib.load(model_path)
+model_data = joblib.load("/code/model_params.pkl")
+W = model_data["weights"]
+B = model_data["bias"]
 
 class InputData(BaseModel):
     CRIM: float
@@ -39,6 +39,6 @@ def predict_price(data: InputData):
         ]
     ])
 
-    prediction = model.predict(features)[0]
-    # return {"prediction": float(prediction)}
-    return {"prediction": ""}
+    prediction = np.dot(features, W) + B
+    return {"prediction": float(prediction)}
+    # return {"prediction": ""}

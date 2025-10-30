@@ -1,0 +1,26 @@
+**MLOps Evolution: Model Registry, Robust APIs, and Testing**
+# Set up a Model Registry (using MLFlow) for managing model versions.
+Local setup of the MLFlow Model Registry.
+Updated model-building script to register new model versions.
+The FastAPI application now dynamically fetches the desired model version from the registry.
+
+# Enhance FastAPI with Pydantic data validation for robustness.
+API request body is defined using a Pydantic model.
+Added String and Numeric Validations to input features for data quality control.
+Endpoint includes an optional parameter to specify the required model version.
+
+# Integrate basic testing (Error tests) into the application.
+Implementation of basic unit tests using FastAPI's built-in testing utility.
+Includes Error tests (handling common incorrect inputs).
+Integration of tests into the GitHub Actions CI/CD pipeline.
+
+# Implement Application and Model Versioning within the API.
+The application version is set to '0.1.0' and displayed in the API metadata.
+The prediction response now includes a 'metadata' object with: app version, model version, datetime of prediction.
+
+Resource
+https://mlflow.org/docs/latest/ml/getting-started/registering-first-model/
+https://fastapi.tiangolo.com/tutorial/body/
+https://fastapi.tiangolo.com/tutorial/path-params-numeric-validations/
+https://fastapi.tiangolo.com/tutorial/testing/
+https://fastapi.tiangolo.com/tutorial/metadata/
